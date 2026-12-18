@@ -37,6 +37,13 @@ and what remains explicitly out of scope.
 
 ## Try it
 
+The Community Edition is currently in private beta.
+
+Planned public access: https://lab.chronexiumlabs.org
+
+Public availability will be announced after deployment
+and access-control verification.
+
 **Free, hosted, no account required.** → `https://chronexium.labs/tools/normalization-analyzer`
 *(placeholder — filled in once the hosted deployment described in this repository's release
 process is actually live; see [CHANGELOG](CHANGELOG.md) for status)*
